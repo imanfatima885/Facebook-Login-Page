@@ -54,7 +54,3 @@ git clone https://github.com/your-username/facebook-login-clone.git
 ## ⚠️ Disclaimer
 
 This project is for educational purposes only. It is a UI clone and is not affiliated with or endorsed by Facebook.
-
----
-
-⭐ If you like this project, consider giving it a star!
